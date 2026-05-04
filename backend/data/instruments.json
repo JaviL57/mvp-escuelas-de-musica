@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ins-1",
+    "centerId": "c-norte",
+    "internalId": "VN-001",
+    "type": "Violín 1/2",
+    "brandModel": "Yamaha",
+    "state": "LOANED",
+    "notes": "Buen estado."
+  },
+  {
+    "id": "ins-2",
+    "centerId": "c-norte",
+    "internalId": "CL-001",
+    "type": "Clarinete",
+    "brandModel": "Buffet",
+    "state": "LOANED",
+    "notes": "Boquilla revisada."
+  }
+]

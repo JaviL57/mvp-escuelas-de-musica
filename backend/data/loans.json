@@ -1,0 +1,19 @@
+[
+  {
+    "id": "loan-1",
+    "instrumentId": "ins-2",
+    "beneficiaryName": "Lucía García López",
+    "startDate": "2024-09-05",
+    "expectedReturnDate": "2024-12-20",
+    "status": "ACTIVE",
+    "incidents": ""
+  },
+  {
+    "id": "loan-1777895874056",
+    "instrumentId": "ins-1",
+    "beneficiaryName": "Pepe García",
+    "startDate": "2026-05-04",
+    "expectedReturnDate": "2026-05-11",
+    "status": "ACTIVE"
+  }
+]

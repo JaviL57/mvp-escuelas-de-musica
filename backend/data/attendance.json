@@ -1,0 +1,29 @@
+[
+  {
+    "id": "att-1",
+    "activityId": "act-1",
+    "sessionDate": "2024-09-10",
+    "studentName": "Lucía",
+    "studentSurname": "García López",
+    "status": "PRESENT",
+    "notes": ""
+  },
+  {
+    "id": "att-2",
+    "activityId": "act-1",
+    "sessionDate": "2024-09-10",
+    "studentName": "Diego",
+    "studentSurname": "Pérez Martín",
+    "status": "ABSENT",
+    "notes": "Avisó la familia."
+  },
+  {
+    "activityId": "act-1",
+    "sessionDate": "2026-05-04",
+    "studentName": "Pepe",
+    "studentSurname": "García",
+    "status": "PRESENT",
+    "notes": "",
+    "id": "att-1777895905387"
+  }
+]

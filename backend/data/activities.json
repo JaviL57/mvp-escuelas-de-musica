@@ -1,0 +1,19 @@
+[
+  {
+    "id": "act-1",
+    "centerId": "c-norte",
+    "name": "Taller de Iniciación Musical",
+    "description": "Actividad grupal básica para nuevos alumnos.",
+    "totalSeats": 10,
+    "status": "ACTIVE",
+    "teacherId": "u-teacher-1"
+  },
+  {
+    "id": "act-2",
+    "centerId": "c-norte",
+    "name": "Ensamble de Viento",
+    "description": "Actividad de conjunto para instrumentos de viento.",
+    "totalSeats": 5,
+    "status": "ACTIVE"
+  }
+]

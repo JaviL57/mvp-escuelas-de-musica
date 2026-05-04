@@ -1,0 +1,28 @@
+[
+  {
+    "id": "u-admin-1",
+    "name": "Admin General",
+    "email": "admin@example.com",
+    "password": "admin123",
+    "role": "ADMIN",
+    "active": true
+  },
+  {
+    "id": "u-staff-1",
+    "name": "Staff Centro Norte",
+    "email": "staff.norte@example.com",
+    "password": "staff123",
+    "role": "STAFF",
+    "centerId": "c-norte",
+    "active": true
+  },
+  {
+    "id": "u-teacher-1",
+    "name": "Profesor Piano",
+    "email": "teacher.piano@example.com",
+    "password": "teacher123",
+    "role": "TEACHER",
+    "centerId": "c-norte",
+    "active": true
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "app-1",
+    "activityId": "act-1",
+    "studentName": "Lucía",
+    "studentSurname": "García López",
+    "studentBirthDate": "2014-05-10",
+    "legalGuardianName": "María López",
+    "legalGuardianPhone": "600000001",
+    "createdAt": "2024-09-01T10:00:00.000Z",
+    "status": "APPROVED",
+    "notes": "Solicitud prioritaria."
+  },
+  {
+    "id": "app-2",
+    "activityId": "act-1",
+    "studentName": "Diego",
+    "studentSurname": "Pérez Martín",
+    "studentBirthDate": "2013-11-02",
+    "legalGuardianName": "Carlos Pérez",
+    "legalGuardianPhone": "600000002",
+    "createdAt": "2024-09-02T11:00:00.000Z",
+    "status": "SUBMITTED"
+  },
+  {
+    "activityId": "act-1",
+    "studentName": "Pepe",
+    "studentSurname": "García",
+    "legalGuardianName": "Ana García",
+    "legalGuardianPhone": "600000000",
+    "notes": "",
+    "id": "app-1777895756630",
+    "createdAt": "2026-05-04T11:55:56.630Z",
+    "status": "SUBMITTED"
+  }
+]
